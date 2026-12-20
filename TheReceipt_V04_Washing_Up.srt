@@ -1,0 +1,411 @@
+1
+00:00:00,000 --> 00:00:05,139
+This is a sink full of dirty dishes. Plates, glasses, a pan, a lot of forks.
+
+2
+00:00:05,359 --> 00:00:09,130
+Now, which is better for the planet: washing them by hand, or putting them
+
+3
+00:00:09,130 --> 00:00:09,938
+in a machine?
+
+4
+00:00:10,258 --> 00:00:14,314
+Most people say by hand. A machine needs electricity, and it looks like
+
+5
+00:00:14,314 --> 00:00:16,186
+it uses a lot of water.
+
+6
+00:00:16,406 --> 00:00:20,509
+And the soap? Surely all those bottles of washing-up liquid are a big part
+
+7
+00:00:20,509 --> 00:00:21,388
+of the problem.
+
+8
+00:00:21,608 --> 00:00:25,340
+But when researchers actually print the receipt, the biggest line isn't
+
+9
+00:00:25,340 --> 00:00:27,715
+the machine, and it isn't the soap.
+
+10
+00:00:27,935 --> 00:00:31,087
+So today, we're reading the receipt of the washing-up.
+
+11
+00:00:31,750 --> 00:00:33,998
+Let's start with one real experiment.
+
+12
+00:00:34,218 --> 00:00:38,386
+At the University of Bonn in Germany, researchers led by Rainer Stamminger
+
+13
+00:00:38,386 --> 00:00:42,901
+gave the same dirty load to one hundred and thirteen people from across
+
+14
+00:00:42,901 --> 00:00:43,248
+Europe.
+
+15
+00:00:43,468 --> 00:00:47,453
+Twelve place settings. That's about a hundred and forty plates, cups, glasses
+
+16
+00:00:47,453 --> 00:00:48,782
+and pieces of cutlery.
+
+17
+00:00:49,002 --> 00:00:52,692
+And they measured everything: the water, the energy, the time.
+
+18
+00:00:52,912 --> 00:00:57,086
+On average, people used about one hundred and three litres of water, and
+
+19
+00:00:57,086 --> 00:00:59,333
+two and a half kilowatt-hours of energy.
+
+20
+00:00:59,553 --> 00:01:01,692
+And it took them seventy-nine minutes.
+
+21
+00:01:02,350 --> 00:01:04,656
+But the average hides the fun part.
+
+22
+00:01:04,876 --> 00:01:08,699
+Some people washed the whole load with around thirty litres. One person
+
+23
+00:01:08,699 --> 00:01:10,292
+used four hundred and forty-seven.
+
+24
+00:01:10,512 --> 00:01:15,127
+Energy was the same story. Many people used between one and two kilowatt-hours...
+
+25
+00:01:15,127 --> 00:01:17,967
+and one person used sixteen and a half.
+
+26
+00:01:18,187 --> 00:01:23,235
+Same dishes. Same sink. A fifteen-times difference, just from how people
+
+27
+00:01:23,235 --> 00:01:23,693
+wash.
+
+28
+00:01:23,913 --> 00:01:28,037
+So the real question isn't hand or machine. It's: whose hands?
+
+29
+00:01:28,716 --> 00:01:29,749
+Now the machine.
+
+30
+00:01:29,969 --> 00:01:34,646
+A good dishwasher of that time used about fifteen litres of water and about
+
+31
+00:01:34,646 --> 00:01:37,318
+one kilowatt-hour for the same twelve place settings.
+
+32
+00:01:37,538 --> 00:01:42,020
+And modern machines are even better. In tests by the British consumer group
+
+33
+00:01:42,020 --> 00:01:46,847
+Which?, dishwashers on eco mode used about seven tenths of a litre per place
+
+34
+00:01:46,847 --> 00:01:50,295
+setting. By hand, it was about four and a half.
+
+35
+00:01:50,515 --> 00:01:55,219
+So how does a machine use so little water? It doesn't fill up like a bath.
+
+36
+00:01:55,219 --> 00:01:57,865
+It sprays the same few litres again and again.
+
+37
+00:01:58,085 --> 00:02:02,927
+And here's the important part: most of the energy, by hand or by machine,
+
+38
+00:02:02,927 --> 00:02:05,348
+goes into one thing. Heating the water.
+
+39
+00:02:06,016 --> 00:02:10,648
+Water: about one hundred and three litres by hand, about fifteen in the
+
+40
+00:02:10,648 --> 00:02:11,004
+machine.
+
+41
+00:02:11,224 --> 00:02:16,039
+Energy: about two and a half kilowatt-hours by hand, about one in the machine.
+
+42
+00:02:16,259 --> 00:02:21,201
+Time: seventy-nine minutes by hand. With a machine, just loading and unloading.
+
+43
+00:02:21,421 --> 00:02:23,100
+And the biggest line? Hot water.
+
+44
+00:02:25,282 --> 00:02:29,340
+Now let's talk about the soap. That's the line people feel guilty about.
+
+45
+00:02:29,560 --> 00:02:34,005
+Washing-up liquid is mostly water and surfactants. Surfactants are the molecules
+
+46
+00:02:34,005 --> 00:02:40,068
+that grab grease, and many of them are made from palm oil, coconut oil or
+
+47
+00:02:40,068 --> 00:02:40,472
+petroleum.
+
+48
+00:02:40,692 --> 00:02:44,992
+In a twenty twenty-three life cycle study of a liquid detergent, making
+
+49
+00:02:44,992 --> 00:02:49,292
+one litre came to about three hundred and fourteen grams of CO2.
+
+50
+00:02:49,512 --> 00:02:54,025
+And quick note: when we say CO2 here, we mean CO2 equivalent. Other gases
+
+51
+00:02:54,025 --> 00:02:58,861
+are converted into the amount of CO2 that would warm the planet by the same
+
+52
+00:02:58,861 --> 00:02:59,183
+amount.
+
+53
+00:02:59,403 --> 00:03:03,517
+A European industry scenario uses about eight millilitres of washing-up
+
+54
+00:03:03,517 --> 00:03:08,454
+liquid for four place settings. So for our twelve, that's about twenty-four
+
+55
+00:03:08,454 --> 00:03:08,865
+millilitres.
+
+56
+00:03:09,085 --> 00:03:13,988
+Our math: twenty-four millilitres of soap is about seven or eight grams
+
+57
+00:03:13,988 --> 00:03:14,805
+of CO2.
+
+58
+00:03:15,025 --> 00:03:19,329
+Now compare that with the hot water. Heating two and a half kilowatt-hours
+
+59
+00:03:19,329 --> 00:03:23,964
+of water, with gas or an average European grid, is roughly half a kilogram
+
+60
+00:03:23,964 --> 00:03:24,626
+of CO2.
+
+61
+00:03:24,846 --> 00:03:28,865
+So the soap is a few grams. The hot water is hundreds of grams.
+
+62
+00:03:29,516 --> 00:03:31,322
+And the soap makers agree.
+
+63
+00:03:31,542 --> 00:03:35,794
+A twenty twenty-five life cycle study, funded by Procter and Gamble, the
+
+64
+00:03:35,794 --> 00:03:39,336
+company behind brands like Fairy, looked at detergents across Europe.
+
+65
+00:03:39,556 --> 00:03:43,331
+For hand dishwashing liquid, about ninety-three percent of the carbon footprint
+
+66
+00:03:43,331 --> 00:03:48,478
+came from the use phase, not the factory. And the use phase is mostly heating
+
+67
+00:03:48,478 --> 00:03:48,821
+water.
+
+68
+00:03:49,041 --> 00:03:52,683
+For dishwasher detergent, it was about seventy-seven percent.
+
+69
+00:03:52,903 --> 00:03:57,513
+Of course, they sell soap. So it's in their interest to say the soap isn't
+
+70
+00:03:57,513 --> 00:04:01,816
+the problem. But the physics agrees with them: hot water takes a lot of
+
+71
+00:04:01,816 --> 00:04:02,123
+energy.
+
+72
+00:04:02,782 --> 00:04:03,848
+Now the twist.
+
+73
+00:04:04,068 --> 00:04:07,833
+In twenty twenty, researchers at the University of Michigan compared hand
+
+74
+00:04:07,833 --> 00:04:12,624
+and machine washing over ten years, for a family running four loads a week.
+
+75
+00:04:12,844 --> 00:04:17,853
+Typical hand washing, the way most people actually do it, added up to about
+
+76
+00:04:17,853 --> 00:04:20,358
+five thousand six hundred kilograms of CO2.
+
+77
+00:04:20,578 --> 00:04:23,108
+A typical dishwasher? About two thousand one hundred.
+
+78
+00:04:23,328 --> 00:04:28,602
+But then they tested the best way to wash by hand: two basins. One with
+
+79
+00:04:28,602 --> 00:04:33,173
+hot soapy water for scrubbing, one with cold water for rinsing. No running
+
+80
+00:04:33,173 --> 00:04:33,525
+tap.
+
+81
+00:04:33,745 --> 00:04:37,908
+That came to about one thousand six hundred kilograms. Slightly less than
+
+82
+00:04:37,908 --> 00:04:42,072
+even the best dishwasher habits, at about one thousand nine hundred and
+
+83
+00:04:42,072 --> 00:04:42,419
+sixty.
+
+84
+00:04:42,639 --> 00:04:46,306
+And here's the small print: that study was supported by Whirlpool, a company
+
+85
+00:04:46,306 --> 00:04:50,255
+that makes dishwashers. And it still found a way of washing by hand that
+
+86
+00:04:50,255 --> 00:04:50,537
+wins.
+
+87
+00:04:51,216 --> 00:04:52,868
+So let's print the full receipt.
+
+88
+00:04:53,088 --> 00:04:57,524
+Running tap, by hand: the longest receipt. Lots of hot water going straight
+
+89
+00:04:57,524 --> 00:04:58,548
+down the drain.
+
+90
+00:04:58,768 --> 00:05:01,754
+A full dishwasher on eco mode: much shorter.
+
+91
+00:05:01,974 --> 00:05:05,240
+Two basins, by hand: about as short as the machine.
+
+92
+00:05:05,460 --> 00:05:09,064
+And the soap, on every receipt, is a tiny line at the bottom.
+
+93
+00:05:09,284 --> 00:05:12,625
+The longest line, every single time, is the hot water.
+
+94
+00:05:13,282 --> 00:05:15,678
+So this doesn't mean you need to buy a dishwasher.
+
+95
+00:05:15,898 --> 00:05:20,310
+If you have one, fill it up, use eco mode, and don't rinse the plates under
+
+96
+00:05:20,310 --> 00:05:22,791
+the tap first. Just scrape them into the bin.
+
+97
+00:05:23,011 --> 00:05:28,359
+If you wash by hand, don't let the hot tap run. Fill a bowl, scrub, then
+
+98
+00:05:28,359 --> 00:05:29,695
+rinse with cold water.
+
+99
+00:05:29,915 --> 00:05:33,129
+And don't stress about the soap. Using a little less is good, but it's not
+
+100
+00:05:33,129 --> 00:05:33,772
+the big line.
+
+101
+00:05:33,992 --> 00:05:38,206
+So next time you stand at the sink, you'll know which line is the long one.
+
+102
+00:05:38,426 --> 00:05:42,163
+What should we print next? Tell us in the comments. We read every one.
+
+103
+00:05:42,383 --> 00:05:44,324
+This was The Receipt.

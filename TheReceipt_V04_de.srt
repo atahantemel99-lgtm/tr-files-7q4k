@@ -1,0 +1,423 @@
+1
+00:00:00,000 --> 00:00:02,570
+Das ist eine Spüle voller schmutzigem Geschirr.
+
+2
+00:00:02,570 --> 00:00:05,139
+Teller, Gläser, eine Pfanne, jede Menge Gabeln.
+
+3
+00:00:05,359 --> 00:00:09,938
+Was ist besser für den Planeten: von Hand spülen oder in die Maschine damit?
+
+4
+00:00:10,258 --> 00:00:14,419
+Die meisten sagen: von Hand. Eine Maschine braucht Strom, und sie sieht aus, als
+
+5
+00:00:14,419 --> 00:00:16,187
+würde sie viel Wasser verbrauchen.
+
+6
+00:00:16,407 --> 00:00:20,855
+Und das Spülmittel? All die Flaschen sind doch bestimmt ein großer Teil des
+
+7
+00:00:20,855 --> 00:00:21,388
+Problems.
+
+8
+00:00:21,608 --> 00:00:25,978
+Aber wenn Forschende den Kassenbon wirklich ausdrucken, ist der größte Posten weder
+
+9
+00:00:25,978 --> 00:00:27,715
+die Maschine noch das Spülmittel.
+
+10
+00:00:27,935 --> 00:00:31,088
+Heute lesen wir also den Kassenbon des Abwaschs.
+
+11
+00:00:31,750 --> 00:00:33,998
+Fangen wir mit einem echten Experiment an.
+
+12
+00:00:34,218 --> 00:00:39,608
+An der Universität Bonn gaben Forschende um Rainer Stamminger hundertdreizehn
+
+13
+00:00:39,608 --> 00:00:43,249
+Menschen aus ganz Europa dieselbe schmutzige Ladung.
+
+14
+00:00:43,469 --> 00:00:47,979
+Zwölf Maßgedecke. Das sind etwa hundertvierzig Teller, Tassen, Gläser und
+
+15
+00:00:47,979 --> 00:00:48,782
+Besteckteile.
+
+16
+00:00:49,002 --> 00:00:52,692
+Und sie haben alles gemessen: das Wasser, die Energie, die Zeit.
+
+17
+00:00:52,912 --> 00:00:57,793
+Im Schnitt brauchten die Leute etwa hundertdrei Liter Wasser und zweieinhalb
+
+18
+00:00:57,793 --> 00:00:59,334
+Kilowattstunden Energie.
+
+19
+00:00:59,554 --> 00:01:01,693
+Und sie brauchten neunundsiebzig Minuten.
+
+20
+00:01:02,350 --> 00:01:04,656
+Aber der Durchschnitt versteckt den spannenden Teil.
+
+21
+00:01:04,876 --> 00:01:07,812
+Manche schafften die ganze Ladung mit rund dreißig Litern.
+
+22
+00:01:07,812 --> 00:01:10,293
+Eine Person brauchte vierhundertsiebenundvierzig.
+
+23
+00:01:10,513 --> 00:01:15,654
+Bei der Energie dasselbe. Viele lagen zwischen einer und zwei Kilowattstunden...
+
+24
+00:01:15,654 --> 00:01:17,968
+und eine Person bei sechzehneinhalb.
+
+25
+00:01:18,188 --> 00:01:23,108
+Dasselbe Geschirr. Dieselbe Spüle. Ein fünfzehnfacher Unterschied, nur durch die Art
+
+26
+00:01:23,108 --> 00:01:23,694
+zu spülen.
+
+27
+00:01:23,914 --> 00:01:26,875
+Die eigentliche Frage ist also nicht Hand oder Maschine.
+
+28
+00:01:26,875 --> 00:01:28,038
+Sondern: wessen Hände?
+
+29
+00:01:28,717 --> 00:01:29,750
+Jetzt zur Maschine.
+
+30
+00:01:29,970 --> 00:01:34,521
+Eine gute Spülmaschine aus dieser Zeit brauchte für dieselben zwölf Maßgedecke etwa
+
+31
+00:01:34,521 --> 00:01:37,318
+fünfzehn Liter Wasser und etwa eine Kilowattstunde.
+
+32
+00:01:37,538 --> 00:01:41,384
+Und moderne Maschinen sind noch besser. In Tests der britischen
+
+33
+00:01:41,384 --> 00:01:46,389
+Verbraucherorganisation Which? brauchten Spülmaschinen im Eco-Programm etwa sieben
+
+34
+00:01:46,389 --> 00:01:50,295
+Zehntel Liter pro Maßgedeck. Von Hand waren es etwa viereinhalb.
+
+35
+00:01:50,515 --> 00:01:53,168
+Wie kommt eine Maschine mit so wenig Wasser aus?
+
+36
+00:01:53,168 --> 00:01:57,479
+Sie läuft nicht voll wie eine Badewanne. Sie sprüht dieselben paar Liter immer
+
+37
+00:01:57,479 --> 00:01:57,866
+wieder.
+
+38
+00:01:58,086 --> 00:02:02,184
+Und jetzt kommt das Wichtige: Der Großteil der Energie, ob von Hand oder in der
+
+39
+00:02:02,184 --> 00:02:05,348
+Maschine, geht in eine einzige Sache. Das Wasser zu erhitzen.
+
+40
+00:02:06,017 --> 00:02:11,005
+Wasser: etwa hundertdrei Liter von Hand, etwa fünfzehn in der Maschine.
+
+41
+00:02:11,225 --> 00:02:16,040
+Energie: etwa zweieinhalb Kilowattstunden von Hand, etwa eine in der Maschine.
+
+42
+00:02:16,260 --> 00:02:21,201
+Zeit: neunundsiebzig Minuten von Hand. Mit Maschine nur Ein- und Ausräumen.
+
+43
+00:02:21,421 --> 00:02:23,101
+Und der größte Posten? Heißes Wasser.
+
+44
+00:02:25,283 --> 00:02:28,285
+Reden wir jetzt über das Spülmittel. Das ist der Posten, bei dem Leute ein
+
+45
+00:02:28,285 --> 00:02:29,340
+schlechtes Gewissen haben.
+
+46
+00:02:29,560 --> 00:02:33,267
+Spülmittel besteht vor allem aus Wasser und Tensiden.
+
+47
+00:02:33,267 --> 00:02:38,864
+Tenside sind die Moleküle, die Fett packen, und viele werden aus Palmöl, Kokosöl
+
+48
+00:02:38,864 --> 00:02:40,472
+oder Erdöl hergestellt.
+
+49
+00:02:40,692 --> 00:02:44,331
+In einer Ökobilanz aus dem Jahr zweitausenddreiundzwanzig zu einem
+
+50
+00:02:44,331 --> 00:02:48,741
+Flüssigwaschmittel kam die Herstellung eines Liters auf etwa dreihundertvierzehn
+
+51
+00:02:48,741 --> 00:02:49,293
+Gramm CO2.
+
+52
+00:02:49,513 --> 00:02:53,572
+Kurzer Hinweis: Wenn wir hier CO2 sagen, meinen wir CO2-Äquivalente.
+
+53
+00:02:53,572 --> 00:02:58,288
+Andere Gase werden in die Menge CO2 umgerechnet, die den Planeten genauso stark
+
+54
+00:02:58,288 --> 00:02:59,183
+erwärmen würde.
+
+55
+00:02:59,403 --> 00:03:04,106
+Ein Szenario der europäischen Branche rechnet mit etwa acht Millilitern Spülmittel
+
+56
+00:03:04,106 --> 00:03:08,866
+für vier Maßgedecke. Für unsere zwölf sind das also etwa vierundzwanzig Milliliter.
+
+57
+00:03:09,086 --> 00:03:14,163
+Unsere Rechnung: Vierundzwanzig Milliliter Spülmittel sind etwa sieben bis acht
+
+58
+00:03:14,163 --> 00:03:14,805
+Gramm CO2.
+
+59
+00:03:15,025 --> 00:03:19,340
+Jetzt der Vergleich mit dem heißen Wasser. Zweieinhalb Kilowattstunden Wasser zu
+
+60
+00:03:19,340 --> 00:03:23,763
+erhitzen, mit Gas oder dem durchschnittlichen europäischen Strommix, sind grob ein
+
+61
+00:03:23,763 --> 00:03:24,626
+halbes Kilo CO2.
+
+62
+00:03:24,846 --> 00:03:28,866
+Das Spülmittel sind also ein paar Gramm. Das heiße Wasser Hunderte Gramm.
+
+63
+00:03:29,516 --> 00:03:31,323
+Und die Spülmittelhersteller sehen das genauso.
+
+64
+00:03:31,543 --> 00:03:35,392
+Eine Ökobilanz aus dem Jahr zweitausendfünfundzwanzig, finanziert von Procter and
+
+65
+00:03:35,392 --> 00:03:39,337
+Gamble, dem Konzern hinter Marken wie Fairy, untersuchte Spülmittel in ganz Europa.
+
+66
+00:03:39,557 --> 00:03:43,880
+Beim Handspülmittel stammten etwa dreiundneunzig Prozent des CO2-Fußabdrucks aus der
+
+67
+00:03:43,880 --> 00:03:47,792
+Nutzungsphase, nicht aus der Fabrik. Und die Nutzungsphase ist vor allem das
+
+68
+00:03:47,792 --> 00:03:48,821
+Erhitzen von Wasser.
+
+69
+00:03:49,041 --> 00:03:52,683
+Beim Spülmaschinenmittel waren es etwa siebenundsiebzig Prozent.
+
+70
+00:03:52,903 --> 00:03:56,974
+Natürlich verkaufen sie Spülmittel. Es liegt also in ihrem Interesse zu sagen, dass
+
+71
+00:03:56,974 --> 00:04:00,456
+das Spülmittel nicht das Problem ist. Aber die Physik gibt ihnen recht:
+
+72
+00:04:00,456 --> 00:04:02,124
+Heißes Wasser kostet viel Energie.
+
+73
+00:04:02,783 --> 00:04:03,849
+Jetzt kommt die Wendung.
+
+74
+00:04:04,069 --> 00:04:08,319
+Zweitausendzwanzig verglichen Forschende der University of Michigan Hand- und
+
+75
+00:04:08,319 --> 00:04:12,624
+Maschinenspülen über zehn Jahre, für eine Familie mit vier Ladungen pro Woche.
+
+76
+00:04:12,844 --> 00:04:18,124
+Typisches Spülen von Hand, so wie die meisten es wirklich machen, kam auf etwa
+
+77
+00:04:18,124 --> 00:04:20,358
+fünftausendsechshundert Kilo CO2.
+
+78
+00:04:20,578 --> 00:04:23,109
+Eine typische Spülmaschine? Etwa zweitausendeinhundert.
+
+79
+00:04:23,329 --> 00:04:26,429
+Dann testeten sie die beste Art, von Hand zu spülen:
+
+80
+00:04:26,429 --> 00:04:31,260
+zwei Becken. Eins mit heißem Spülwasser zum Schrubben, eins mit kaltem Wasser zum
+
+81
+00:04:31,260 --> 00:04:33,525
+Klarspülen. Kein laufender Wasserhahn.
+
+82
+00:04:33,745 --> 00:04:36,336
+Das ergab etwa eintausendsechshundert Kilo.
+
+83
+00:04:36,336 --> 00:04:40,672
+Etwas weniger als selbst die besten Spülmaschinen-Gewohnheiten, mit etwa
+
+84
+00:04:40,672 --> 00:04:42,419
+eintausendneunhundertsechzig.
+
+85
+00:04:42,639 --> 00:04:46,120
+Und hier das Kleingedruckte: Die Studie wurde von Whirlpool unterstützt, einer
+
+86
+00:04:46,120 --> 00:04:49,645
+Firma, die Spülmaschinen herstellt. Und trotzdem fand sie eine Art, von Hand zu
+
+87
+00:04:49,645 --> 00:04:50,538
+spülen, die gewinnt.
+
+88
+00:04:51,216 --> 00:04:52,868
+Drucken wir also den kompletten Kassenbon.
+
+89
+00:04:53,088 --> 00:04:55,847
+Laufender Wasserhahn, von Hand: der längste Bon.
+
+90
+00:04:55,847 --> 00:04:58,549
+Jede Menge heißes Wasser direkt in den Abfluss.
+
+91
+00:04:58,769 --> 00:05:01,755
+Eine volle Spülmaschine im Eco-Programm: viel kürzer.
+
+92
+00:05:01,975 --> 00:05:05,240
+Zwei Becken, von Hand: ungefähr so kurz wie die Maschine.
+
+93
+00:05:05,460 --> 00:05:09,065
+Und das Spülmittel ist auf jedem Bon eine winzige Zeile ganz unten.
+
+94
+00:05:09,285 --> 00:05:12,626
+Die längste Zeile ist jedes Mal das heiße Wasser.
+
+95
+00:05:13,283 --> 00:05:15,679
+Das heißt also nicht, dass du eine Spülmaschine kaufen musst.
+
+96
+00:05:15,899 --> 00:05:19,600
+Wenn du eine hast: voll beladen, Eco-Programm nutzen und die Teller vorher nicht
+
+97
+00:05:19,600 --> 00:05:22,792
+unter dem Wasserhahn abspülen. Einfach die Reste in den Müll kratzen.
+
+98
+00:05:23,012 --> 00:05:26,647
+Wenn du von Hand spülst: das heiße Wasser nicht laufen lassen.
+
+99
+00:05:26,647 --> 00:05:29,696
+Eine Schüssel füllen, schrubben, dann kalt abspülen.
+
+100
+00:05:29,916 --> 00:05:31,682
+Und mach dir wegen des Spülmittels keinen Stress.
+
+101
+00:05:31,682 --> 00:05:33,772
+Etwas weniger ist gut, aber es ist nicht der große Posten.
+
+102
+00:05:33,992 --> 00:05:38,010
+Wenn du also das nächste Mal an der Spüle stehst, weißt du, welche Zeile die lange
+
+103
+00:05:38,010 --> 00:05:38,206
+ist.
+
+104
+00:05:38,426 --> 00:05:40,295
+Wovon sollen wir als Nächstes den Bon drucken?
+
+105
+00:05:40,295 --> 00:05:42,164
+Schreib es in die Kommentare. Wir lesen jeden.
+
+106
+00:05:42,384 --> 00:05:44,325
+Das war The Receipt.
