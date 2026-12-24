@@ -1,0 +1,511 @@
+1
+00:00:00,300 --> 00:00:03,480
+Suyu aç. Şimdi de, küvetin tıkacını tak.
+
+2
+00:00:04,150 --> 00:00:07,419
+Evet, duş alacaksın. Biliyorum. Sen yine de tak.
+
+3
+00:00:09,300 --> 00:00:10,766
+Burası, Left It On.
+
+4
+00:00:15,300 --> 00:00:18,691
+Yıllardır aynı şeyi duyuyorsun. Duş, küvetten az su harcar.
+
+5
+00:00:19,505 --> 00:00:23,840
+İyi de, küvet dolunca durur. Duş ise, sen çıkana kadar akar.
+
+6
+00:00:25,731 --> 00:00:29,277
+Şimdi fişe bak. Sarı çizgi, dolu bir küvet demek.
+
+7
+00:00:33,110 --> 00:00:37,494
+Bir İngiliz araştırmasında, ortalama duş o çizgiye varmadan bitmiş.
+
+8
+00:00:37,494 --> 00:00:40,307
+En güçlüsü ise, beş dakika dolmadan geçmiş.
+
+9
+00:00:42,355 --> 00:00:46,298
+Peki ya seninki? Bana bakma... Cevap, ayağının altında.
+
+10
+00:00:48,120 --> 00:00:51,913
+İki yazıcımız var. Soldaki, o ortalama duş.
+
+11
+00:00:51,913 --> 00:00:54,736
+Sekiz dakikada altmış iki litre.
+
+12
+00:00:55,728 --> 00:01:01,560
+Sağdaki, canavar. Dakikada on yedi litre. Araştırmanın en güçlüsü.
+
+13
+00:01:03,529 --> 00:01:06,792
+İkisinin de koştuğu çizgi mi? Seksen litre.
+
+14
+00:01:09,060 --> 00:01:13,074
+Seninki hangisi? Bir kova kap. Evdeki en büyük sürahi de olur.
+
+15
+00:01:14,039 --> 00:01:16,841
+On saniyeyi birlikte sayacağız. Hazır mısın?
+
+16
+00:01:18,000 --> 00:01:18,824
+Başla.
+
+17
+00:01:28,000 --> 00:01:28,786
+Dur.
+
+18
+00:01:29,416 --> 00:01:33,283
+İçindekini altıyla çarp. Dakikada kaç litre aktığını bulursun.
+
+19
+00:01:34,125 --> 00:01:37,292
+Bir litreden biraz fazlaysa, soldaki yazıcı sensin.
+
+20
+00:01:39,112 --> 00:01:42,858
+Üç litreye yakınsa... merhaba canavar.
+
+21
+00:01:46,730 --> 00:01:49,188
+Peki, bunları kim oturup saymış?
+
+22
+00:01:49,948 --> 00:01:54,082
+Bir şirket, yüz İngiliz ailenin banyosuna sensör takmış.
+
+23
+00:01:54,082 --> 00:01:57,699
+On gün sonra, elinde iki bin altı yüz duş varmış.
+
+24
+00:01:58,767 --> 00:02:03,471
+O şirket Unilever'di. Unilever, duş jeli satıyor.
+
+25
+00:02:05,390 --> 00:02:07,884
+Biz de, duş jeli satmayan birini aradık.
+
+26
+00:02:08,656 --> 00:02:13,617
+Amerika'da ölçümü su sektörü yapmış. Yedi yüzden fazla evde.
+
+27
+00:02:14,537 --> 00:02:18,384
+Onlar da yedi virgül sekiz dakika, yaklaşık altmış litre bulmuş.
+
+28
+00:02:19,210 --> 00:02:22,853
+Başka ülke. Neredeyse aynı duş.
+
+29
+00:02:24,693 --> 00:02:27,428
+Yani sabunu satanla suyu satan, aynı şeyi söylüyor.
+
+30
+00:02:31,000 --> 00:02:33,962
+Canavar, kırk litreyi geçti bile.
+
+31
+00:02:34,743 --> 00:02:37,992
+Yarım küvet etti. Daha kimse saç kremine dokunmadı.
+
+32
+00:02:41,110 --> 00:02:44,058
+Kusura bakma ama, faturayı da konuşmamız lazım.
+
+33
+00:02:44,856 --> 00:02:48,760
+Bu kış İngiltere'de, doğalgaz ve su sayacı olan bir evde,
+
+34
+00:02:48,760 --> 00:02:51,706
+bir litre sıcak duş bir peniden biraz ucuz.
+
+35
+00:02:52,736 --> 00:02:56,725
+Yaklaşık yarısı ısıtma. Gerisi, suyun kendisi.
+
+36
+00:02:58,588 --> 00:03:01,770
+Yani litreleri peni diye oku, neredeyse tutar.
+
+37
+00:03:03,598 --> 00:03:05,699
+Tamam. Duşun tadını da kaçırdım.
+
+38
+00:03:08,440 --> 00:03:12,381
+En sevdiğim duş deneyinde, kimse deneyde olduğunu bilmiyordu.
+
+39
+00:03:13,218 --> 00:03:16,223
+Surrey Üniversitesi'nde araştırmacılar,
+
+40
+00:03:16,223 --> 00:03:19,383
+iki yüz doksan duşa gizlice sensör koydu.
+
+41
+00:03:19,383 --> 00:03:20,693
+Sonra beklediler.
+
+42
+00:03:21,761 --> 00:03:25,304
+Otuz dokuz hafta sonra, ellerinde seksen altı bin duş vardı.
+
+43
+00:03:27,143 --> 00:03:29,678
+Basıncın zayıf olduğu, saatin olmadığı yerde,
+
+44
+00:03:29,678 --> 00:03:32,100
+insanlar yaklaşık altmış bir litre harcadı.
+
+45
+00:03:32,991 --> 00:03:36,182
+Basıncın güçlü olduğu, küçük bir saatin göründüğü yerde ise,
+
+46
+00:03:36,182 --> 00:03:37,991
+on yedi litrenin altında kaldılar.
+
+47
+00:03:38,411 --> 00:03:43,989
+Güçlü duş, daha az su harcadı. Daha çok değil. Saatin de payı var tabii.
+
+48
+00:03:45,941 --> 00:03:51,341
+Küçük yazı. Tek bir kampüstü, ve duyurulduğunda henüz hakem onayından geçmemişti.
+
+49
+00:03:53,298 --> 00:03:57,313
+Şimdi o saati bir düşün. Sen yıkanırken, sayıyor.
+
+50
+00:03:58,154 --> 00:04:04,092
+Bu videonun yaptığı da, tam olarak o. Belki şu an duşunu kısaltıyor.
+
+51
+00:04:06,061 --> 00:04:08,397
+İzlenme süremiz için, berbat bir fikir.
+
+52
+00:04:12,000 --> 00:04:15,455
+Dikkat. Canavarın çizgiye otuz saniyesi kaldı.
+
+53
+00:04:16,266 --> 00:04:19,570
+Şu an yetmiş iki litrede. Küvet, seksen.
+
+54
+00:04:21,397 --> 00:04:27,207
+Güçlü duş sendeyse, sıra sende. Şampuanı durula. Çabuk.
+
+55
+00:04:37,000 --> 00:04:37,819
+Beş.
+
+56
+00:04:38,000 --> 00:04:38,810
+Dört.
+
+57
+00:04:39,000 --> 00:04:39,824
+Üç.
+
+58
+00:04:40,000 --> 00:04:40,675
+İki.
+
+59
+00:04:41,000 --> 00:04:41,695
+Bir.
+
+60
+00:04:42,400 --> 00:04:43,418
+İşte bu, bir küvet.
+
+61
+00:04:45,102 --> 00:04:49,306
+Dört dakika kırk iki saniye sürdü. Ve hâlâ basıyor.
+
+62
+00:04:51,180 --> 00:04:55,744
+Tıkaç takılıysa, aşağı bak. Canavar sendeyse, fişin orada duruyor.
+
+63
+00:05:00,000 --> 00:05:03,458
+Küvete ne dersen de. En azından dürüst.
+
+64
+00:05:04,264 --> 00:05:07,136
+Bütün hesabı, daha sen içine girmeden gösteriyor.
+
+65
+00:05:08,922 --> 00:05:11,388
+Duş ise her litreyi giderden yolluyor.
+
+66
+00:05:11,388 --> 00:05:13,854
+Ne kadar biriktiğini, hiç görmüyorsun.
+
+67
+00:05:14,761 --> 00:05:19,227
+Küvetin bir de ikinci hayatı var. Senden sonra, başkası da girebiliyor.
+
+68
+00:05:21,110 --> 00:05:26,918
+Aile tarihinde kimse şöyle bağırmamıştır: Duş suyunu bana sakla.
+
+69
+00:05:33,550 --> 00:05:38,599
+Hadi. Evde bir kavga çıkaralım. Sizde en uzun duşu kim alıyor?
+
+70
+00:05:40,523 --> 00:05:42,995
+Adını yüksek sesle söyle. Bekliyorum.
+
+71
+00:05:43,754 --> 00:05:48,363
+İngiltere'deki araştırmada, erkek çocuklar çıktı. Ortalama on dakika.
+
+72
+00:05:49,262 --> 00:05:54,874
+Banyoda en uzun kalan, genç kızlardı. Ama suyu açık bırakan, oğlanlardı.
+
+73
+00:05:56,847 --> 00:06:00,833
+Soldaki yazıcıda on dakika, yetmiş yedi litre ediyor.
+
+74
+00:06:00,833 --> 00:06:02,638
+Neredeyse tam bir küvet.
+
+75
+00:06:03,581 --> 00:06:09,562
+Canavarda ise, yüz yetmiş. İki küvetten fazla. Tek bir çocuk için.
+
+76
+00:06:11,540 --> 00:06:15,645
+Bunu, az önce adını söylediğin kişiye gönder. Ya da, ondan özür dile.
+
+77
+00:06:23,540 --> 00:06:27,074
+Diyelim ki, bir dakika erken çıktın. Ne kazandın?
+
+78
+00:06:27,894 --> 00:06:31,770
+Soldaki yazıcıda, yaklaşık sekiz litre. Yedi peni.
+
+79
+00:06:33,629 --> 00:06:36,561
+Biliyorum. Yerde görsen, eğilip almazsın.
+
+80
+00:06:36,561 --> 00:06:38,992
+Şimdi bir de, aile olarak hesapla.
+
+81
+00:06:39,906 --> 00:06:43,747
+Dört kişi, bir dakika erken, her gün, bir yıl boyunca.
+
+82
+00:06:44,581 --> 00:06:46,677
+Yaklaşık doksan sekiz sterlin.
+
+83
+00:06:47,443 --> 00:06:50,112
+Canavarda ise, iki yüz on altı.
+
+84
+00:06:51,895 --> 00:06:56,868
+Hepsi, bir dakika için. Çoğu şarkı üç dakika. Sen daha kısa bir şarkı seç.
+
+85
+00:07:04,000 --> 00:07:10,376
+Yedi dakika oldu. Canavar yüz yirmi litrede. Bir buçuk küvet.
+
+86
+00:07:12,382 --> 00:07:16,863
+Ortalama duş, elli beşte. Havluya uzanıyor.
+
+87
+00:07:21,620 --> 00:07:25,453
+Bilmeye değer bir şey var. Basınçla debi, aynı şey değil.
+
+88
+00:07:26,276 --> 00:07:30,128
+Basınç, suyun sana ne kadar sert vurduğu. Debi ise, ne kadar ödediğin.
+
+89
+00:07:30,974 --> 00:07:34,537
+İyi bir duş başlığı güçlü hissettirir, ama yine de yavaş basar.
+
+90
+00:07:36,372 --> 00:07:38,512
+O yüzden broşüre değil, kovaya güven.
+
+91
+00:07:46,000 --> 00:07:50,264
+Geliyor. On saniye sonra, ortalama insan duştan çıkıyor.
+
+92
+00:07:59,200 --> 00:08:00,734
+Ve... kapandı.
+
+93
+00:08:01,364 --> 00:08:05,991
+Sekiz dakika. Altmış iki litre. Elli dört peni.
+
+94
+00:08:06,864 --> 00:08:10,051
+Küvet olsaydı, seksen litre, yetmiş peni tutardı.
+
+95
+00:08:11,860 --> 00:08:14,068
+Yani eski tavsiye doğruymuş.
+
+96
+00:08:14,068 --> 00:08:16,355
+Ortalama duş, küveti yeniyor.
+
+97
+00:08:16,355 --> 00:08:17,775
+On sekiz litreyle.
+
+98
+00:08:22,900 --> 00:08:25,298
+Ama kimse ortalama değil. Ve içimden bir ses,
+
+99
+00:08:25,298 --> 00:08:27,163
+senin hâlâ orada olduğunu söylüyor.
+
+100
+00:08:28,400 --> 00:08:32,125
+Sorun değil. Kâğıdın da bir yere gittiği yok.
+
+101
+00:08:34,530 --> 00:08:38,430
+O kelimenin arkasında, biraz küçük yazı var. Ortalama.
+
+102
+00:08:40,292 --> 00:08:44,328
+İki bin yirmi dörtte, o gizli sensörlerin arkasındaki psikolog,
+
+103
+00:08:44,328 --> 00:08:45,801
+ilginç bir şey söyledi.
+
+104
+00:08:46,738 --> 00:08:49,371
+İngiltere halkını son ölçtüklerinde,
+
+105
+00:08:49,371 --> 00:08:53,100
+ortalama sekiz dakika değilmiş. On virgül sekizmiş.
+
+106
+00:08:55,104 --> 00:08:59,832
+Bu rakamın arkasındaki makaleyi bulamadık. O yüzden, fişe girmiyor.
+
+107
+00:09:01,729 --> 00:09:06,173
+Ama doğruysa, ortalama İngiliz duşu, birazdan bu çizgiyi geçecek.
+
+108
+00:09:12,000 --> 00:09:15,061
+Bu arada, canavar. On saniye daha.
+
+109
+00:09:24,800 --> 00:09:25,711
+İki küvet.
+
+110
+00:09:26,371 --> 00:09:30,380
+Bir kişi. Dokuz buçuk dakika. İki dolu küvet.
+
+111
+00:09:36,500 --> 00:09:40,839
+Peki, duş mu, küvet mi? Cevap, buzdolabı kapağına sığıyor.
+
+112
+00:09:42,716 --> 00:09:47,699
+Seksen litreyi al. Dakikada akan litreye böl. İşte o kadar dakikan var.
+
+113
+00:09:48,605 --> 00:09:50,710
+Dakikada sekiz akıyorsa, on dakikan var.
+
+114
+00:09:52,466 --> 00:09:54,419
+On akıyorsa, sekiz.
+
+115
+00:09:56,156 --> 00:09:58,398
+Canavarda ise, beş bile değil.
+
+116
+00:10:05,500 --> 00:10:10,091
+Ve hâlâ içeride olanlar için, soldaki yazıcı da geldi.
+
+117
+00:10:15,000 --> 00:10:15,810
+Dört.
+
+118
+00:10:16,000 --> 00:10:16,824
+Üç.
+
+119
+00:10:17,000 --> 00:10:17,675
+İki.
+
+120
+00:10:18,000 --> 00:10:18,695
+Bir.
+
+121
+00:10:19,400 --> 00:10:20,608
+Bu da, bir küvet.
+
+122
+00:10:21,549 --> 00:10:24,879
+On dakika on dokuz saniye. Ortalama duş bile,
+
+123
+00:10:24,879 --> 00:10:28,726
+sonunda oraya varıyor. Tek yapman gereken, çıkmamak.
+
+124
+00:10:30,130 --> 00:10:35,302
+Çıktığında, saat kaçı gösteriyordu? Yorumlara yaz. Sadece rakamı.
+
+125
+00:10:37,449 --> 00:10:40,410
+Tıkaç takılıysa, suyun nereye kadar geldiğini de söyle.
+
+126
+00:10:40,410 --> 00:10:42,079
+Yanılıyorsak, bilmek istiyoruz.
+
+127
+00:10:44,177 --> 00:10:45,622
+Bu, Left It On'du.
+
+128
+00:10:47,543 --> 00:10:49,585
+Şimdi git, ve kapat şunu.

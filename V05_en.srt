@@ -1,0 +1,555 @@
+1
+00:00:00,300 --> 00:00:03,480
+Turn the shower on. Now, put the plug in.
+
+2
+00:00:04,150 --> 00:00:07,419
+Yes, I know it's a shower. Do it anyway.
+
+3
+00:00:09,300 --> 00:00:10,766
+This is Left It On.
+
+4
+00:00:15,300 --> 00:00:18,691
+You've always been told a shower uses less water than a bath.
+
+5
+00:00:19,505 --> 00:00:23,840
+But a bath stops when it's full. A shower only stops when you do.
+
+6
+00:00:25,731 --> 00:00:29,277
+So watch the receipt. The yellow line is a full bath.
+
+7
+00:00:33,110 --> 00:00:36,677
+In one British study, the average shower got out in time.
+
+8
+00:00:36,677 --> 00:00:40,307
+The strongest one crossed that line in under five minutes.
+
+9
+00:00:42,355 --> 00:00:46,298
+And yours? Well... you're standing in the evidence.
+
+10
+00:00:48,120 --> 00:00:50,647
+You get two printers. On the left,
+
+11
+00:00:50,647 --> 00:00:53,472
+that average shower. Sixty-two litres,
+
+12
+00:00:53,472 --> 00:00:54,736
+in eight minutes.
+
+13
+00:00:55,728 --> 00:00:59,408
+On the right, the monster. Seventeen litres a minute.
+
+14
+00:00:59,408 --> 00:01:01,560
+The strongest one in the study.
+
+15
+00:01:03,529 --> 00:01:06,792
+And the line they're both heading for? Eighty litres.
+
+16
+00:01:09,060 --> 00:01:13,074
+Which one is yours? Grab a bucket, or the biggest jug you own.
+
+17
+00:01:14,039 --> 00:01:16,841
+We'll count ten seconds together. Ready?
+
+18
+00:01:18,000 --> 00:01:18,824
+Go.
+
+19
+00:01:28,000 --> 00:01:28,786
+Stop.
+
+20
+00:01:29,416 --> 00:01:33,283
+Multiply what's in there by six. That's your litres per minute.
+
+21
+00:01:34,125 --> 00:01:37,292
+If it's a litre and a bit, you're the printer on the left.
+
+22
+00:01:39,112 --> 00:01:42,858
+If it's nearly three litres... hello, monster.
+
+23
+00:01:46,730 --> 00:01:49,188
+So who sat there and counted all this?
+
+24
+00:01:49,948 --> 00:01:54,227
+A company put sensors in the bathrooms of a hundred British families.
+
+25
+00:01:54,227 --> 00:01:57,699
+Ten days later, it had two thousand six hundred showers.
+
+26
+00:01:58,767 --> 00:02:03,471
+That company was Unilever. And Unilever sells shower gel.
+
+27
+00:02:05,390 --> 00:02:07,884
+So we looked for somebody who doesn't.
+
+28
+00:02:08,656 --> 00:02:13,617
+In America, the water industry measured more than seven hundred homes.
+
+29
+00:02:14,537 --> 00:02:18,384
+They got seven point eight minutes, and about sixty litres.
+
+30
+00:02:19,210 --> 00:02:22,853
+Different country. Almost exactly the same shower.
+
+31
+00:02:24,693 --> 00:02:27,428
+The soap people and the water people agree.
+
+32
+00:02:31,000 --> 00:02:33,962
+The monster has just gone past forty litres.
+
+33
+00:02:34,743 --> 00:02:37,992
+That's half a bath, and nobody's touched the conditioner.
+
+34
+00:02:41,110 --> 00:02:44,058
+I'm sorry, but we have to talk about the bill.
+
+35
+00:02:44,856 --> 00:02:48,669
+In Britain this winter, with gas heating and a water meter,
+
+36
+00:02:48,669 --> 00:02:51,706
+a litre of hot shower costs just under a penny.
+
+37
+00:02:52,736 --> 00:02:56,725
+About half of that is heat. The rest is the water itself.
+
+38
+00:02:58,588 --> 00:03:01,770
+So read the litres as pennies, and you're nearly right.
+
+39
+00:03:03,598 --> 00:03:05,699
+There. I've ruined it for you.
+
+40
+00:03:08,440 --> 00:03:12,381
+My favourite shower experiment is one nobody knew they were in.
+
+41
+00:03:13,218 --> 00:03:18,824
+At the University of Surrey, researchers hid sensors in two hundred and ninety
+
+42
+00:03:18,824 --> 00:03:20,693
+showers. Then they waited.
+
+43
+00:03:21,761 --> 00:03:25,304
+Thirty-nine weeks later, they had eighty-six thousand showers.
+
+44
+00:03:27,143 --> 00:03:29,841
+Where the pressure was weak, with no timer,
+
+45
+00:03:29,841 --> 00:03:32,100
+people used nearly sixty-one litres.
+
+46
+00:03:32,991 --> 00:03:36,451
+Where the pressure was strong, and they could see a little clock,
+
+47
+00:03:36,451 --> 00:03:37,675
+it was under seventeen.
+
+48
+00:03:38,411 --> 00:03:43,989
+The stronger shower used less water. Not more. The clock helped, too.
+
+49
+00:03:45,941 --> 00:03:48,228
+Small print. It was a single campus,
+
+50
+00:03:48,228 --> 00:03:51,341
+and not yet peer reviewed when they announced it.
+
+51
+00:03:53,298 --> 00:03:57,313
+Now think about what that clock is. It counts while you shower.
+
+52
+00:03:58,154 --> 00:04:00,718
+Which is exactly what this video does.
+
+53
+00:04:00,718 --> 00:04:04,092
+It might be making your shower shorter, right now.
+
+54
+00:04:06,061 --> 00:04:08,397
+As a business model, it's terrible.
+
+55
+00:04:12,000 --> 00:04:15,455
+Heads up. The monster is thirty seconds from the line.
+
+56
+00:04:16,266 --> 00:04:19,570
+It's on seventy-two litres. A bath is eighty.
+
+57
+00:04:21,397 --> 00:04:23,637
+So if you've got the big shower,
+
+58
+00:04:23,637 --> 00:04:27,207
+this is your moment. Get that shampoo out. Quickly.
+
+59
+00:04:37,000 --> 00:04:37,819
+Five.
+
+60
+00:04:38,000 --> 00:04:38,810
+Four.
+
+61
+00:04:39,000 --> 00:04:39,824
+Three.
+
+62
+00:04:40,000 --> 00:04:40,675
+Two.
+
+63
+00:04:41,000 --> 00:04:41,695
+One.
+
+64
+00:04:42,400 --> 00:04:43,418
+That's a bath.
+
+65
+00:04:45,102 --> 00:04:49,306
+It took four minutes and forty-two seconds. And it's still printing.
+
+66
+00:04:51,180 --> 00:04:52,884
+If the plug's in, look down.
+
+67
+00:04:52,884 --> 00:04:55,744
+If you've got the monster, that's your receipt.
+
+68
+00:05:00,000 --> 00:05:03,458
+Say what you like about a bath. At least it's honest.
+
+69
+00:05:04,264 --> 00:05:07,136
+It shows you the whole bill, before you get in.
+
+70
+00:05:08,922 --> 00:05:12,189
+A shower sends every litre straight down the drain,
+
+71
+00:05:12,189 --> 00:05:13,854
+so you never see the pile.
+
+72
+00:05:14,761 --> 00:05:19,227
+A bath even gets a second life. Somebody can get in after you.
+
+73
+00:05:21,110 --> 00:05:24,982
+In the history of families, nobody has ever shouted:
+
+74
+00:05:24,982 --> 00:05:26,918
+save me your shower water.
+
+75
+00:05:33,550 --> 00:05:35,714
+Right. Time to start an argument.
+
+76
+00:05:35,714 --> 00:05:38,599
+Who takes the longest showers in your house?
+
+77
+00:05:40,523 --> 00:05:42,995
+Say the name out loud. I'll wait.
+
+78
+00:05:43,754 --> 00:05:48,363
+In the British study, it was the boys. Ten minutes, on average.
+
+79
+00:05:49,262 --> 00:05:52,255
+The teenage girls spent longest in the bathroom.
+
+80
+00:05:52,255 --> 00:05:54,874
+But it was the boys who left the water on.
+
+81
+00:05:56,847 --> 00:06:01,025
+On the left printer, ten minutes is seventy-seven litres.
+
+82
+00:06:01,025 --> 00:06:02,638
+Almost exactly a bath.
+
+83
+00:06:03,581 --> 00:06:06,680
+On the monster, it's a hundred and seventy.
+
+84
+00:06:06,680 --> 00:06:09,562
+That's two baths and a bit. For one boy.
+
+85
+00:06:11,540 --> 00:06:15,645
+Send this to whoever you just named. Or, apologise to them.
+
+86
+00:06:23,540 --> 00:06:27,074
+So let's say you get out one minute earlier. What's that worth?
+
+87
+00:06:27,894 --> 00:06:31,770
+On the left printer, about eight litres. Seven pence.
+
+88
+00:06:33,629 --> 00:06:38,992
+I know. You wouldn't bend down to pick it up. But now, do it as a family.
+
+89
+00:06:39,906 --> 00:06:43,747
+Four people, one minute quicker, every day, for a year.
+
+90
+00:06:44,581 --> 00:06:46,677
+That's about ninety-eight pounds.
+
+91
+00:06:47,443 --> 00:06:50,112
+With the monster, it's two hundred and sixteen.
+
+92
+00:06:51,895 --> 00:06:55,011
+All that, for one minute. Most songs are three.
+
+93
+00:06:55,011 --> 00:06:56,868
+So just pick a shorter song.
+
+94
+00:07:04,000 --> 00:07:08,435
+Seven minutes in, the monster is on a hundred and twenty litres.
+
+95
+00:07:08,435 --> 00:07:10,376
+That's one and a half baths.
+
+96
+00:07:12,382 --> 00:07:16,863
+The average shower is on fifty-five. And it's reaching for the towel.
+
+97
+00:07:21,620 --> 00:07:25,453
+One thing worth knowing. Pressure and flow are not the same thing.
+
+98
+00:07:26,276 --> 00:07:30,128
+Pressure is how hard it hits you. Flow is how much you pay for.
+
+99
+00:07:30,974 --> 00:07:34,537
+A good shower head can feel strong, and still print slowly.
+
+100
+00:07:36,372 --> 00:07:38,512
+So trust the bucket, not the brochure.
+
+101
+00:07:46,000 --> 00:07:50,264
+Here it comes. In ten seconds, the average person gets out.
+
+102
+00:07:59,200 --> 00:08:00,734
+And... off.
+
+103
+00:08:01,364 --> 00:08:05,991
+Eight minutes. Sixty-two litres. Fifty-four pence.
+
+104
+00:08:06,864 --> 00:08:10,051
+A bath would have been eighty litres, and seventy pence.
+
+105
+00:08:11,860 --> 00:08:16,388
+So the old advice holds up. The average shower beats the bath.
+
+106
+00:08:16,388 --> 00:08:17,775
+By eighteen litres.
+
+107
+00:08:22,900 --> 00:08:26,749
+But nobody's average. And I have a feeling you're still in there.
+
+108
+00:08:28,400 --> 00:08:32,125
+That's fine. The paper isn't going anywhere either.
+
+109
+00:08:34,530 --> 00:08:38,430
+There's some small print hiding behind that word: average.
+
+110
+00:08:40,292 --> 00:08:45,801
+In twenty twenty-four, the psychologist behind those hidden sensors said something interesting.
+
+111
+00:08:46,738 --> 00:08:49,613
+The last time they measured the British public,
+
+112
+00:08:49,613 --> 00:08:53,100
+the average wasn't eight minutes. It was ten point eight.
+
+113
+00:08:55,104 --> 00:08:57,892
+We couldn't find the paper behind that number.
+
+114
+00:08:57,892 --> 00:08:59,832
+So it doesn't go on the receipt.
+
+115
+00:09:01,729 --> 00:09:06,173
+But if it's right, the average British shower is about to cross this line.
+
+116
+00:09:12,000 --> 00:09:15,061
+Meanwhile, the monster. Ten more seconds.
+
+117
+00:09:24,800 --> 00:09:25,711
+Two baths.
+
+118
+00:09:26,371 --> 00:09:30,380
+One person. Nine and a half minutes. Two full tubs.
+
+119
+00:09:36,500 --> 00:09:40,839
+So, shower or bath? The answer fits on your fridge.
+
+120
+00:09:42,716 --> 00:09:45,730
+Take eighty. Divide it by your litres per minute.
+
+121
+00:09:45,730 --> 00:09:47,699
+That's how many minutes you get.
+
+122
+00:09:48,605 --> 00:09:50,695
+At eight a minute, you've got ten.
+
+123
+00:09:52,466 --> 00:09:54,419
+At ten a minute, you've got eight.
+
+124
+00:09:56,156 --> 00:09:58,398
+And the monster gets less than five.
+
+125
+00:10:05,500 --> 00:10:07,858
+And for everyone who's still in there:
+
+126
+00:10:07,858 --> 00:10:10,091
+the printer on the left has arrived.
+
+127
+00:10:15,000 --> 00:10:15,810
+Four.
+
+128
+00:10:16,000 --> 00:10:16,824
+Three.
+
+129
+00:10:17,000 --> 00:10:17,675
+Two.
+
+130
+00:10:18,000 --> 00:10:18,695
+One.
+
+131
+00:10:19,400 --> 00:10:20,608
+That's a bath too.
+
+132
+00:10:21,549 --> 00:10:26,654
+Ten minutes, nineteen. Even the average shower gets there in the end.
+
+133
+00:10:26,654 --> 00:10:28,726
+All you have to do, is stay.
+
+134
+00:10:30,130 --> 00:10:32,748
+What did your clock say when you got out?
+
+135
+00:10:32,748 --> 00:10:35,302
+Put it in the comments. Just the number.
+
+136
+00:10:37,449 --> 00:10:40,216
+And if the plug was in, tell us how high it came.
+
+137
+00:10:40,216 --> 00:10:42,079
+We'd like to know if we're wrong.
+
+138
+00:10:44,177 --> 00:10:45,622
+This was Left It On.
+
+139
+00:10:47,543 --> 00:10:49,585
+Now go, and turn it off.
