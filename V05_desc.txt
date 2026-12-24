@@ -1,0 +1,35 @@
+Turn the shower on, put the plug in, press play. This receipt runs on the same clock as your shower, litre by litre, for the whole video. When the paper touches the yellow line, that shower has used as much water as a full bath. Then look down: your own tub can check our numbers.
+
+Tell us your time in the comments. Just the number.
+
+CHAPTERS
+0:00 Plug in, press play
+0:48 Pick your printer
+1:09 The ten-second bucket test
+1:46 Who counted 2,600 showers?
+2:31 Half a bath, and what it costs
+3:08 The showers nobody knew were watched
+4:12 The monster hits the bath line
+5:00 Why a bath is honest
+5:33 Who takes the longest showers?
+6:23 What one minute is worth
+7:04 Seven minutes in
+7:21 Pressure is not flow
+7:46 The average person gets out
+8:34 The small print behind "average"
+9:12 Two baths
+9:36 The rule for your fridge
+10:05 The average printer arrives
+
+SOURCES
+- Unilever shower study, UK, 2011: 100 families, 10 days, 2,600 recorded showers. Average shower 8 minutes and 62 L, average bath 80 L: https://ukerc-observatory.ac.uk/case_study/unilever-showering-practices-survey/ . Unilever sells shower gel, and we could not read the full study, only the summary and press coverage. The fastest power shower (a bath in 4 min 42 s, 136 L in 8 minutes) and boys averaging ten minutes come from 2011 press reports, the second one from edie.
+- Residential End Uses of Water, Version 2 (Water Research Foundation, 2016), 762 US homes: 7.8 minutes, 15.8 US gallons (about 60 L), as summarised by WaterDM for the Alliance for Water Efficiency.
+- Hidden-sensor study, Universities of Surrey, Swansea and Bristol, 2024 preprint: 290 showers, 39 weeks, 86,421 showers taken: https://doi.org/10.17605/osf.io/ntzgc . Not peer reviewed when announced.
+- 10.8 minutes: Ian Walker (Swansea University), quoted by Sky News in March 2024. We could not find the paper behind it.
+- Prices: Ofgem price cap, 1 January to 31 March 2027, gas 10.96p per kWh. Metered water plus sewerage about £4.20 per cubic metre (Thames Water and Severn Trent, 2026/27).
+
+OUR MATH
+Average flow 62 L / 8 min = 7.75 L/min. Fastest power shower 17 L/min. Heating one litre by 30 °C takes 0.035 kWh, or 0.041 kWh of gas in an 85% efficient boiler: about 0.45p. Water and sewerage: about 0.42p. Total about 0.87p per litre. Electric showers, unmetered homes and other countries will differ. One minute less a day for four people: 11,315 L (£98) or 24,820 L (£216) a year.
+
+The narration voice is synthetic (AI) and the animation is original. The sound effects and the intro music are our own.
+If we got something wrong, we fix it and pin the correction here.
