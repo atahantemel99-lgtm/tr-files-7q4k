@@ -1,0 +1,40 @@
+Your bicycle has a fuel tank, and you filled it at breakfast. We ran the same five kilometres on porridge, chicken, tomatoes and beef, and bent one car trip into a wheel to see who gets round first.
+
+What was in your tank this morning? Be honest about the biscuit.
+
+CHAPTERS
+0:00 Your bike has a fuel tank
+0:30 One car trip, bent into a wheel
+1:07 The engine that never switches off
+1:31 Monday: porridge
+1:58 Tuesday: chicken
+2:25 Wednesday: tomatoes
+3:10 Thursday: beef
+3:56 Friday: what people really eat
+4:38 The car you did not hear
+5:09 The small print, and a biscuit
+5:59 The lazy one
+6:25 So, is it greener?
+
+THE NUMBERS (one person, 5 km)
+Petrol car 1,213 g · Electric car 437 g · Oats 130 g · Chicken 569 g · Tomatoes 1,135 g · Beef from dairy herds 1,255 g · Beef 3,679 g
+Real UK diets: vegan 158 g · low meat 304 g · medium meat 387 g · high meat (100 g+ a day) 547 g
+
+HOW WE COUNTED (our math)
+We charge the bike only for the extra energy over sitting in a car: about 20 kcal a km for a 75 kg rider. We add 7 g a km for building the bike. All of it is assumed to be eaten back, until the last part of the video, where we ask whether that is true.
+"Average" in the video means the medium meat group of the Oxford study.
+
+SOURCES
+UK Government greenhouse gas conversion factors 2026 (petrol car, electric car, fuel production)
+ICCT 2025, life-cycle emissions of passenger cars in the EU (building the car and battery). Funded by the European Climate Foundation.
+Poore & Nemecek 2018, Science, via Our World in Data (food, world averages)
+Scarborough et al. 2023, Nature Food, EPIC-Oxford, 55,504 people (real diets). Funded by Wellcome, Cancer Research UK and the MRC. Diets were recorded in the 1990s.
+Compendium of Physical Activities 2024 (cycling 6.8 MET, driving 2.0 MET)
+OECD/ITF 2020 (building bikes and e-bikes)
+Mizdrak et al. 2020, using Martin et al. 2015 (57% eaten back, range 19 to 96; an estimate, not a measurement)
+DESNZ weekly road fuel prices, December 2026 · Oats: Tesco, £0.85 a kilo
+E-bike: 10 Wh a km is our own assumption.
+
+This video uses a synthetic voice and computer-drawn animation.
+
+#cycling #climate #electriccars
