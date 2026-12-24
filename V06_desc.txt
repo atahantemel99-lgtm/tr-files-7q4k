@@ -1,0 +1,31 @@
+"Who left this on?" is the most famous line in the house. So we left one light on for the whole video, lined up six household fights by how loud they are, then lined them up again by what they really cost. Every fight gets two prices: pounds, and days of one light bulb.
+
+What does your house shout about? Tell us in the comments. We might print it next.
+
+CHAPTERS
+0:00 This light is staying on
+0:38 Six fights, ranked by shouting
+1:00 The same six, by what we pay
+1:23 Number six: the classic
+1:52 Number five: who left this on?
+2:44 Number four: I was watching that
+3:07 Number three: heating the street
+3:41 Number two: the quiet one
+4:07 Number one: who touched this?
+4:49 The small print
+5:44 So, is dad right?
+
+SOURCES
+- What homes argue about: Opinium survey for Uswitch, 2,000 people, UK, January 2026: https://www.uswitch.com/media-centre/2026/02/warm-and-peace-one-in-five-brits-secretly-change-the-thermostat-behind-their-partners-back/ . Uswitch is a price comparison site that earns money from energy switching.
+- Fridge, TV, open window and the 2012 lighting habit: "How much energy could be saved by making small changes to everyday household behaviours?", UK government (DECC), 2012: https://assets.publishing.service.gov.uk/media/5a7a4493e5274a34770e5727/6923-how-much-energy-could-be-saved-by-making-small-cha.pdf . These are modelled estimates, not measurements, and the ranges are wide.
+- Lights and tumble dryer today: Energy Saving Trust, quick tips: https://energysavingtrust.org.uk/hub/quick-tips-to-save-energy/
+- One degree, about £130 a year: Jessica Few and Tadj Oreszczyn, University College London, 2022, smart meter data from 2021, comparing different homes: https://www.ucl.ac.uk/news/2022/dec/analysis-energy-bills-how-much-money-does-turning-down-thermostat-actually-save
+- One degree, the lower number: Zapata-Webborn et al., Energy and Buildings 305 (2024) 113869, 2,074 homes, winter 2022/23, thermostat settings reported by the residents: https://www.sciencedirect.com/science/article/pii/S037877882301099X
+- 18 degrees: World Health Organization, Housing and Health Guidelines, 2018.
+- Prices: Ofgem price cap, 1 January to 31 March 2027, electricity 32.69p and gas 10.96p per kWh: https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-january-and-31-march-2027
+
+OUR MATH
+One 9 W bulb on day and night: 79 kWh, about £26 a year. Fridge 5 kWh = £1.63 (worst case 40 kWh = £13). Lights about 28 kWh = £9. TV 49 kWh = £16. Bedroom window 420 kWh of gas = £46. Dryer about 202 kWh = £66. One degree: about £132, or £37 with the lower study. The 2012 lighting habit: 130 kWh, £42 at this winter's price. Your home, your prices and other countries will differ.
+
+The narration voice is synthetic (AI) and the animation is original. The sound effects and the intro music are our own.
+If we got something wrong, we fix it and pin the correction here.
