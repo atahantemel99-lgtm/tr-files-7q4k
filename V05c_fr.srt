@@ -1,0 +1,547 @@
+1
+00:00:00,300 --> 00:00:03,480
+Ouvrez la douche. Et maintenant, mettez le bouchon.
+
+2
+00:00:04,150 --> 00:00:07,419
+Oui, je sais, c'est une douche. Faites-le quand même.
+
+3
+00:00:09,300 --> 00:00:10,766
+Ici Left It On.
+
+4
+00:00:15,300 --> 00:00:18,932
+On vous a toujours dit qu'une douche consomme moins d'eau qu'un bain.
+
+5
+00:00:19,505 --> 00:00:21,688
+Mais un bain s'arrête quand il est plein.
+
+6
+00:00:21,688 --> 00:00:24,137
+Une douche ne s'arrête que quand vous arrêtez.
+
+7
+00:00:25,731 --> 00:00:29,277
+Alors regardez le ticket. La ligne jaune, c'est un bain plein.
+
+8
+00:00:33,110 --> 00:00:36,708
+Dans une étude britannique, la douche moyenne est sortie à temps.
+
+9
+00:00:36,708 --> 00:00:40,307
+La plus puissante a franchi cette ligne en moins de cinq minutes.
+
+10
+00:00:42,355 --> 00:00:46,298
+Et la vôtre ? Eh bien... vous avez les pieds dans la preuve.
+
+11
+00:00:48,120 --> 00:00:52,857
+Deux imprimantes. À gauche, la douche britannique moyenne.
+
+12
+00:00:52,857 --> 00:00:54,736
+62 litres en 8 minutes.
+
+13
+00:00:55,728 --> 00:01:00,119
+À droite, un monstre. La douche la plus rapide de la même étude.
+
+14
+00:01:00,119 --> 00:01:01,560
+17 litres par minute.
+
+15
+00:01:03,529 --> 00:01:06,792
+Et la ligne jaune, c'est un bain moyen. 80 litres.
+
+16
+00:01:09,060 --> 00:01:13,074
+Laquelle est la vôtre ? Prenez un seau, ou votre plus grand pichet.
+
+17
+00:01:14,039 --> 00:01:16,841
+On compte dix secondes avec vous. Prêt ?
+
+18
+00:01:18,000 --> 00:01:18,824
+Partez.
+
+19
+00:01:28,000 --> 00:01:28,786
+Stop.
+
+20
+00:01:29,416 --> 00:01:33,283
+Multipliez par six. Ce sont vos litres par minute.
+
+21
+00:01:34,125 --> 00:01:37,336
+Un bon litre dans le seau ? Vous êtes l'imprimante de gauche.
+
+22
+00:01:39,112 --> 00:01:42,858
+Presque trois ? Vous êtes le monstre.
+
+23
+00:01:46,730 --> 00:01:49,928
+Vous vous demandez peut-être qui s'est assis pour compter tout ça.
+
+24
+00:01:49,948 --> 00:01:55,593
+Une entreprise a posé des capteurs chez cent familles britanniques.
+
+25
+00:01:55,593 --> 00:01:57,699
+Dix jours. 2 600 douches.
+
+26
+00:01:58,767 --> 00:02:03,471
+L'entreprise, c'était Unilever. Unilever vend du gel douche.
+
+27
+00:02:05,390 --> 00:02:07,884
+Alors on a cherché quelqu'un qui n'en vend pas.
+
+28
+00:02:08,656 --> 00:02:13,617
+En Amérique, le secteur de l'eau a mesuré les douches de plus de 700 foyers.
+
+29
+00:02:14,537 --> 00:02:18,384
+7,8 minutes. Environ 60 litres.
+
+30
+00:02:19,210 --> 00:02:22,853
+Autre pays. Presque exactement la même douche.
+
+31
+00:02:24,693 --> 00:02:27,482
+Les gens du savon et les gens de l'eau sont d'accord.
+
+32
+00:02:31,000 --> 00:02:33,962
+Le monstre vient de passer les 40 litres.
+
+33
+00:02:34,743 --> 00:02:38,059
+C'est un demi-bain, et personne n'a touché à l'après-shampoing.
+
+34
+00:02:41,110 --> 00:02:44,058
+Je suis désolé, mais il faut qu'on parle de la facture.
+
+35
+00:02:44,856 --> 00:02:48,482
+Cet hiver en Grande-Bretagne, avec le gaz et un compteur d'eau,
+
+36
+00:02:48,482 --> 00:02:51,706
+un litre de douche chaude coûte un peu moins d'un penny.
+
+37
+00:02:52,736 --> 00:02:54,677
+Environ la moitié, c'est la chaleur.
+
+38
+00:02:54,677 --> 00:02:56,725
+L'autre moitié, c'est l'eau elle-même.
+
+39
+00:02:58,588 --> 00:03:02,114
+Une astuce : lisez les litres en pence, et vous avez presque juste.
+
+40
+00:03:03,598 --> 00:03:05,699
+Voilà. Je vous l'ai gâchée.
+
+41
+00:03:08,440 --> 00:03:12,381
+Mon expérience de douche préférée. Personne ne savait y participer.
+
+42
+00:03:13,218 --> 00:03:20,693
+Des chercheurs ont caché des capteurs dans 290 douches de l'Université du Surrey.
+
+43
+00:03:21,761 --> 00:03:25,304
+39 semaines. 86 000 douches.
+
+44
+00:03:27,143 --> 00:03:30,234
+Certaines avaient peu de pression et pas de minuteur.
+
+45
+00:03:30,234 --> 00:03:32,100
+Près de 61 litres à chaque fois.
+
+46
+00:03:32,991 --> 00:03:37,542
+D'autres avaient une forte pression et une petite horloge visible. Moins de 17.
+
+47
+00:03:38,411 --> 00:03:43,989
+Plus de pression, moins d'eau. L'horloge a aidé aussi.
+
+48
+00:03:45,941 --> 00:03:48,196
+En petits caractères : un seul campus,
+
+49
+00:03:48,196 --> 00:03:51,341
+et pas encore de relecture par des pairs à l'annonce.
+
+50
+00:03:53,298 --> 00:03:55,164
+Maintenant, pensez à cette horloge.
+
+51
+00:03:55,164 --> 00:03:57,403
+Elle compte pendant que vous vous douchez.
+
+52
+00:03:58,154 --> 00:04:00,366
+C'est exactement ce que vous regardez.
+
+53
+00:04:00,366 --> 00:04:04,092
+Cette vidéo raccourcit peut-être votre douche en ce moment même.
+
+54
+00:04:06,061 --> 00:04:08,482
+Comme modèle économique, c'est catastrophique.
+
+55
+00:04:12,000 --> 00:04:15,455
+Attention. Le monstre est à 30 secondes de la ligne.
+
+56
+00:04:16,266 --> 00:04:19,570
+Il est à 72 litres. Un bain, c'est 80.
+
+57
+00:04:21,397 --> 00:04:27,207
+Si vous avez la grosse douche, c'est le moment. Rincez le shampoing. Vite.
+
+58
+00:04:37,000 --> 00:04:37,819
+Cinq.
+
+59
+00:04:38,000 --> 00:04:38,810
+Quatre.
+
+60
+00:04:39,000 --> 00:04:39,824
+Trois.
+
+61
+00:04:40,000 --> 00:04:40,675
+Deux.
+
+62
+00:04:41,000 --> 00:04:41,695
+Un.
+
+63
+00:04:42,400 --> 00:04:43,418
+Ça, c'est un bain.
+
+64
+00:04:45,102 --> 00:04:49,306
+Quatre minutes 42. Et ça imprime encore.
+
+65
+00:04:51,180 --> 00:04:53,202
+Bouchon en place ? Regardez en bas.
+
+66
+00:04:53,202 --> 00:04:55,744
+Si vous avez le monstre, voilà votre ticket.
+
+67
+00:05:00,000 --> 00:05:03,458
+Dites ce que vous voulez du bain, au moins il est honnête.
+
+68
+00:05:04,264 --> 00:05:07,136
+Il montre toute l'addition avant que vous entriez.
+
+69
+00:05:08,922 --> 00:05:12,097
+La douche la cache. Chaque litre file dans l'évacuation,
+
+70
+00:05:12,097 --> 00:05:13,854
+et vous ne voyez jamais le tas.
+
+71
+00:05:14,761 --> 00:05:19,227
+Un bain a aussi une deuxième vie. Quelqu'un peut s'en servir après vous.
+
+72
+00:05:21,110 --> 00:05:24,892
+Dans l'histoire des familles, personne n'a jamais crié :
+
+73
+00:05:24,892 --> 00:05:26,918
+garde-moi l'eau de ta douche !
+
+74
+00:05:33,550 --> 00:05:35,942
+Bon, lançons une dispute. Chez vous,
+
+75
+00:05:35,942 --> 00:05:38,599
+qui prend les douches les plus longues ?
+
+76
+00:05:40,523 --> 00:05:42,995
+Dites-le à voix haute. On attend.
+
+77
+00:05:43,754 --> 00:05:48,363
+Dans l'étude britannique, c'étaient les garçons. Dix minutes en moyenne.
+
+78
+00:05:49,262 --> 00:05:52,739
+Les adolescentes restaient le plus dans la salle de bain.
+
+79
+00:05:52,739 --> 00:05:54,874
+Mais les garçons laissaient couler.
+
+80
+00:05:56,847 --> 00:05:59,780
+Dix minutes sur l'imprimante de gauche,
+
+81
+00:05:59,780 --> 00:06:02,638
+c'est 77 litres. Presque un bain pile.
+
+82
+00:06:03,581 --> 00:06:08,008
+Avec le monstre, c'est 170. Deux bains et des poussières,
+
+83
+00:06:08,008 --> 00:06:09,562
+pour un seul garçon.
+
+84
+00:06:11,540 --> 00:06:15,645
+Envoyez ceci à la personne que vous venez d'accuser. Ou excusez-vous.
+
+85
+00:06:23,540 --> 00:06:27,074
+Alors, que vaut une minute ?
+
+86
+00:06:27,894 --> 00:06:31,770
+Sur l'imprimante de gauche, environ 8 litres. 7 pence.
+
+87
+00:06:33,629 --> 00:06:36,981
+Je sais. Vous ne vous baisseriez pas pour les ramasser.
+
+88
+00:06:36,981 --> 00:06:38,992
+Mais faites le calcul en famille.
+
+89
+00:06:39,906 --> 00:06:43,747
+Quatre personnes. Une minute de moins. Chaque jour, pendant un an.
+
+90
+00:06:44,581 --> 00:06:46,677
+Ça fait environ 98 livres.
+
+91
+00:06:47,443 --> 00:06:50,112
+Sur le monstre, 216.
+
+92
+00:06:51,895 --> 00:06:55,447
+Et ce n'est qu'une minute. La plupart des chansons en font trois.
+
+93
+00:06:55,447 --> 00:06:56,868
+Prenez-en une plus courte.
+
+94
+00:07:04,000 --> 00:07:10,376
+Sept minutes. Le monstre est à 120 litres. Un bain et demi.
+
+95
+00:07:11,200 --> 00:07:15,681
+La douche moyenne est à 55, et cherche la serviette.
+
+96
+00:07:21,620 --> 00:07:25,453
+Une chose à savoir : la pression et le débit, ce n'est pas pareil.
+
+97
+00:07:26,276 --> 00:07:30,128
+La pression, c'est la force. Le débit, c'est ce que vous payez.
+
+98
+00:07:30,974 --> 00:07:34,537
+Un bon pommeau peut sembler puissant et imprimer lentement.
+
+99
+00:07:36,372 --> 00:07:38,512
+Voilà pourquoi le seau bat la brochure.
+
+100
+00:07:48,500 --> 00:07:52,764
+On y est. Dix secondes, et la personne moyenne sort.
+
+101
+00:07:59,200 --> 00:08:00,734
+Et, coupé.
+
+102
+00:08:01,364 --> 00:08:05,991
+Huit minutes. 62 litres. 54 pence.
+
+103
+00:08:06,864 --> 00:08:10,051
+Un bain aurait fait 80 litres et 70 pence.
+
+104
+00:08:11,860 --> 00:08:14,384
+Le vieux conseil est donc juste.
+
+105
+00:08:14,384 --> 00:08:17,775
+La douche moyenne bat le bain de 18 litres.
+
+106
+00:08:22,900 --> 00:08:27,058
+Mais personne n'est moyen, et j'ai l'impression que vous êtes encore là-dedans.
+
+107
+00:08:28,400 --> 00:08:32,125
+Pas de souci. Le papier ne va nulle part non plus.
+
+108
+00:08:34,530 --> 00:08:38,430
+Parce que le mot « moyenne » a ses petits caractères.
+
+109
+00:08:40,292 --> 00:08:45,801
+En 2024, le psychologue des capteurs cachés a dit une chose intéressante.
+
+110
+00:08:46,738 --> 00:08:49,981
+La dernière fois qu'ils ont mesuré les Britanniques,
+
+111
+00:08:49,981 --> 00:08:53,100
+la moyenne n'était pas de 8 minutes. C'était 10,8.
+
+112
+00:08:55,104 --> 00:08:57,663
+On n'a pas trouvé l'étude derrière ce chiffre,
+
+113
+00:08:57,663 --> 00:08:59,832
+donc on ne l'imprime pas sur le ticket.
+
+114
+00:09:01,729 --> 00:09:06,173
+Mais si c'est vrai, la douche britannique moyenne va bientôt franchir cette ligne.
+
+115
+00:09:12,000 --> 00:09:15,061
+Regardez le monstre. Dix secondes.
+
+116
+00:09:24,800 --> 00:09:25,711
+Deux bains.
+
+117
+00:09:26,371 --> 00:09:30,380
+Une personne. Neuf minutes et demie. Deux baignoires pleines.
+
+118
+00:09:36,500 --> 00:09:40,839
+Alors, douche ou bain ? Voici la réponse, et elle tient sur un frigo.
+
+119
+00:09:42,716 --> 00:09:45,046
+80 divisé par vos litres par minute.
+
+120
+00:09:45,046 --> 00:09:47,699
+C'est le nombre de minutes que vous avez.
+
+121
+00:09:48,605 --> 00:09:50,695
+Huit par minute ? Vous en avez dix.
+
+122
+00:09:52,466 --> 00:09:54,419
+Dix par minute ? Huit.
+
+123
+00:09:56,156 --> 00:09:58,398
+Le monstre ? Même pas cinq.
+
+124
+00:10:05,500 --> 00:10:10,091
+Et pour ceux qui sont encore là, l'imprimante de gauche est arrivée.
+
+125
+00:10:15,000 --> 00:10:15,810
+Quatre.
+
+126
+00:10:16,000 --> 00:10:16,824
+Trois.
+
+127
+00:10:17,000 --> 00:10:17,675
+Deux.
+
+128
+00:10:18,000 --> 00:10:18,695
+Un.
+
+129
+00:10:19,400 --> 00:10:20,663
+Ça aussi, c'est un bain.
+
+130
+00:10:21,549 --> 00:10:26,886
+10 minutes 19. Même la douche moyenne finit par y arriver.
+
+131
+00:10:26,886 --> 00:10:28,726
+Il suffit de rester.
+
+132
+00:10:30,130 --> 00:10:32,527
+Que disait votre horloge à la sortie ?
+
+133
+00:10:32,527 --> 00:10:35,302
+Écrivez-le en commentaire. Juste le chiffre.
+
+134
+00:10:37,449 --> 00:10:41,221
+Et si vous aviez mis le bouchon, dites-nous jusqu'où l'eau est montée :
+
+135
+00:10:41,221 --> 00:10:43,081
+si on se trompe, on veut le savoir.
+
+136
+00:10:44,177 --> 00:10:45,622
+C'était Left It On.
+
+137
+00:10:47,543 --> 00:10:49,585
+Maintenant, allez la fermer.
