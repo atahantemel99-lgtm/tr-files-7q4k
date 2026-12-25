@@ -1,0 +1,24 @@
+window.requestAnimationFrame=f=>setTimeout(()=>f(performance.now()),16);window.cancelAnimationFrame=clearTimeout;
+window.addL=async(J)=>{const tx=e=>(e.innerText||e.textContent||'').trim();const sl=ms=>new Promise(r=>setTimeout(r,ms));const log=[];
+const seen=e=>e.getBoundingClientRect().height>0;const until=async(f,n=90,ms=400)=>{let v;for(let i=0;i<n;i++){v=f();if(v)return v;await sl(ms)}return null};
+const btn=t=>[...document.querySelectorAll('ytcp-button')].filter(b=>b.textContent.trim()===t&&seen(b)).pop();
+const row=()=>[...document.querySelectorAll('ytgn-video-translation-row')].find(r=>tx(r.querySelector('td'))===J.lang);
+if(row())return ['exists '+tx(row())];
+const db=await until(()=>btn('Dil ekle'));if(!db)return ['no add btn'];db.click();
+const it=await until(()=>[...document.querySelectorAll('tp-yt-paper-item')].find(x=>seen(x)&&x.textContent.trim()===J.lang));if(!it)return ['no lang item'];it.click();
+const d=await until(()=>[...document.querySelectorAll('ytcp-dialog, tp-yt-paper-dialog')].filter(x=>x.textContent.includes('Başlık ve açıklama')&&x.textContent.includes(J.lang)&&x.querySelectorAll('div[contenteditable=true]').length>=2).pop());if(!d)return ['no dialog'];await sl(2000);
+const tbs=[...d.querySelectorAll('div[contenteditable=true]')];
+for(let z=0;z<50&&tx(tbs[0])!==J.title;z++){for(const [i,t] of [[0,J.title],[1,J.desc]]){tbs[i].focus();if(document.activeElement!==tbs[i])break;document.execCommand('selectAll');document.execCommand('insertText',false,t);await sl(300)}await sl(500)}
+if(tx(tbs[0])!==J.title||Math.abs(tx(tbs[1]).length-J.desc.length)>3)return ['TITLE MISMATCH '+tx(tbs[0])];log.push('title ok');
+const b=[...d.querySelectorAll('button')].filter(b=>tx(b)==='Ekle').find(b=>{let p=b;for(let k=0;k<8&&p;k++){p=p.parentElement;if(p&&/^Manuel altyazılar/.test(tx(p)))return true;if(p&&/^(Ses|Küçük)/.test(tx(p)))return false}return false});
+if(!b)return log.concat('no sub btn');b.click();
+const up=()=>[...document.querySelectorAll('ytve-captions-editor *, ytcp-dialog *, tp-yt-paper-dialog *, ytve-modal-host *')].filter(e=>e.children.length===0&&e.textContent.trim()==='Dosya yükle'&&seen(e)).pop();
+const st=await until(()=>btn('Değişiklikleri kaydet')||up());if(!st)return log.concat('no save prompt');if(st.textContent.trim()==='Değişiklikleri kaydet')st.click();
+const el=await until(up);if(!el)return log.concat('no upload option');(el.closest('button,ytcp-button,[role=button],tp-yt-paper-item')||el).click();await sl(1500);
+const inp=await until(()=>document.querySelector('ytve-captions-editor-upload-dialog input#captions-file-loader'));if(!inp)return log.concat('no input');
+const r=await fetch(RAW+J.srt);if(!r.ok)return log.concat('HTTP '+r.status);const dt=new DataTransfer();dt.items.add(new File([await r.blob()],J.srt,{type:'application/x-subrip'}));inp.files=dt.files;inp.dispatchEvent(new Event('change',{bubbles:true}));
+const p=await until(()=>{const p=btn('Yayınla');return [...document.querySelectorAll('textarea')].some(t=>t.value.trim())&&p&&!p.hasAttribute('disabled')&&p.getAttribute('aria-disabled')!=='true'?p:null});if(!p)return log.concat('publish disabled');
+log.push('first: '+[...document.querySelectorAll('textarea')].map(t=>t.value).filter(Boolean)[0]);p.click();
+await until(()=>row()&&/tane yayınlandı/.test(row().textContent),40);log.push(row()?row().textContent.replace(/\s+/g,' ').trim():'no row');return log};
+window.LOG={};window.Q=[['tr','Türkçe'],['es','İspanyolca'],['pt','Portekizce'],['fr','Fransızca'],['de','Almanca'],['id','Endonezce'],['hi','Hintçe'],['ar','Arapça'],['ru','Rusça'],['ja','Japonca'],['ko','Korece']];
+window.go=async()=>{window.DONE=false;delete LOG.stop;for(const [k,n] of Q){if(/yayınlandı/.test(JSON.stringify(LOG[k]||'')))continue;try{LOG[k]=await addL({lang:n,title:T[k][0],desc:T[k][1],srt:VV+'_'+k+'.srt'})}catch(e){LOG[k]='ERR '+e}if(!/tane yayınlandı/.test(JSON.stringify(LOG[k]))){LOG.stop=k;break}await new Promise(r=>setTimeout(r,1500))}DONE=true};
