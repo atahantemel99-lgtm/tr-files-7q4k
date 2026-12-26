@@ -1,0 +1,52 @@
+1
+00:00:00,162 --> 00:00:01,506
+Bir soru, bir şişe su.
+
+2
+00:00:02,903 --> 00:00:04,474
+En azından hikâye böyle.
+
+3
+00:00:05,034 --> 00:00:06,593
+Ama o şişe on ila elli
+
+4
+00:00:06,593 --> 00:00:08,578
+cevaplıktı ve model eskiydi.
+
+5
+00:00:09,331 --> 00:00:11,521
+Sonra Google kendi modelini ölçtü.
+
+6
+00:00:11,521 --> 00:00:13,010
+Sıradan bir yazılı soru.
+
+7
+00:00:13,761 --> 00:00:14,595
+Beş damla.
+
+8
+00:00:15,591 --> 00:00:16,696
+Şimdi bir duş al.
+
+9
+00:00:17,619 --> 00:00:19,651
+İki yüz otuz sekiz bin soru etti.
+
+10
+00:00:20,920 --> 00:00:22,959
+Google'a güvenmiyor musun? Peki.
+
+11
+00:00:23,446 --> 00:00:25,505
+Eski rakamla bile bin iki yüz soru.
+
+12
+00:00:26,809 --> 00:00:28,369
+Yani ne istersen sor.
+
+13
+00:00:28,369 --> 00:00:29,733
+Ama önce duştan çık.
+
