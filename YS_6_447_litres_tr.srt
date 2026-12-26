@@ -1,0 +1,48 @@
+1
+00:00:00,158 --> 00:00:01,316
+Bir lavabo bulaşık.
+
+2
+00:00:01,676 --> 00:00:03,418
+Dört yüz kırk yedi litre su.
+
+3
+00:00:04,604 --> 00:00:05,929
+Beş küvetten fazla.
+
+4
+00:00:06,997 --> 00:00:08,052
+Tek bir yemek için.
+
+5
+00:00:08,504 --> 00:00:10,609
+Almanya'da bir laboratuvarda oldu.
+
+6
+00:00:10,609 --> 00:00:13,177
+Yüz on üç kişiye aynı kirli bulaşık verildi.
+
+7
+00:00:14,189 --> 00:00:16,133
+Ortalama yüz üç litreydi.
+
+8
+00:00:16,133 --> 00:00:17,776
+Makineye on beş yetiyor.
+
+9
+00:00:18,811 --> 00:00:21,477
+O suyla makine neredeyse otuz kere çalışırdı.
+
+10
+00:00:22,644 --> 00:00:23,979
+Kim olduğunu bilmiyoruz.
+
+11
+00:00:24,348 --> 00:00:25,951
+Ama her evde bir tane var.
+
+12
+00:00:26,386 --> 00:00:27,248
+Musluğu dinle.
+

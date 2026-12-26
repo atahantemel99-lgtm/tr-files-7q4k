@@ -1,0 +1,44 @@
+1
+00:00:00,138 --> 00:00:03,362
+Aynı çekirdek. Biri gemiye bindi, biri uçağa.
+
+2
+00:00:04,183 --> 00:00:05,882
+Gemi bir kilo çekirdek için
+
+3
+00:00:05,882 --> 00:00:07,644
+üç yüz gram karbon harcıyor.
+
+4
+00:00:08,474 --> 00:00:09,327
+Peki uçak?
+
+5
+00:00:09,654 --> 00:00:10,478
+On bir kilo.
+
+6
+00:00:11,346 --> 00:00:14,409
+Yani bir espresso artık üç espresso ediyor.
+
+7
+00:00:14,409 --> 00:00:16,209
+Kim uçakla kahve getirir?
+
+8
+00:00:16,209 --> 00:00:18,376
+Daha taze olsun isteyen kavurmacı.
+
+9
+00:00:18,376 --> 00:00:20,092
+Fincan sana bunu söylemez.
+
+10
+00:00:20,092 --> 00:00:22,346
+Biri taze çekirdekle övünürse
+
+11
+00:00:22,346 --> 00:00:24,017
+hangi yoldan geldiğini sor.
+
