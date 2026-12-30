@@ -1,0 +1,44 @@
+1
+00:00:00,120 --> 00:00:02,077
+Dark mode saves your battery, right?
+
+2
+00:00:02,487 --> 00:00:04,783
+Purdue University measured four phones.
+
+3
+00:00:05,343 --> 00:00:07,126
+At full brightness, yes.
+
+4
+00:00:07,126 --> 00:00:08,760
+Around forty per cent.
+
+5
+00:00:09,320 --> 00:00:12,056
+But indoors, your phone sits at about a third.
+
+6
+00:00:12,516 --> 00:00:14,466
+There, it saves three to nine.
+
+7
+00:00:15,126 --> 00:00:16,762
+The real thief is the slider.
+
+8
+00:00:17,322 --> 00:00:19,744
+In one app, light mode at twenty per cent
+
+9
+00:00:19,744 --> 00:00:22,147
+used the same power as dark mode at fifty.
+
+10
+00:00:22,807 --> 00:00:24,743
+So keep it dark if you like it.
+
+11
+00:00:24,743 --> 00:00:26,836
+But for battery, drag that down.
+

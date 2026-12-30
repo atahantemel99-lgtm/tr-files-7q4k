@@ -1,0 +1,57 @@
+{
+ "RF_1": {
+  "v": "RF_1_heating.mp4",
+  "vh": "16c54f9d",
+  "a": "RF_1_heating_tr_ses.m4a",
+  "ah": "5e0f7811",
+  "t": "Is It Cheaper to Leave the Heating On All Day?",
+  "d": "The University of Salford keeps a full-size replica of an old brick terraced house inside a lab. Heated on a timer, two hours in the morning and seven in the evening, it used less gas than when it was heated all day and all night: constant heating took 31% more, for fifteen extra hours a day. If the timer bill is 100, constant heating is 131 (our math, gas only). It is one old house with solid walls and gas heating; the team says the result does not apply to every home.\nSource: University of Salford, Energy House Labs, October 2023.\nThis video uses a synthetic voice and computer-drawn animation.",
+  "tt": "Kaloriferi Bütün Gün Açık Bırakmak Daha mı Ucuz?",
+  "td": "Salford Üniversitesi'nin laboratuvarının içinde gerçek boyutta eski bir tuğla ev var. Kalorifer zamanlayıcıyla, sabah iki akşam yedi saat yanınca daha az gaz harcadı: gece gündüz açık tutmak, günde on beş saat fazlası için %31 daha çok gaz istedi. Zamanlayıcı faturasına 100 dersek sürekli açık 131 (hesap bizim, sadece gaz). Bu tek bir eski ev, duvarları dolu tuğla, ısıtması gazlı; ekip sonucun her eve uymadığını söylüyor.\nKaynak: Salford Üniversitesi, Energy House Labs, Ekim 2023.\nBu videoda yapay ses ve bilgisayarla çizilmiş animasyon var.",
+  "date": "25 Oca 2027"
+ },
+ "RF_2": {
+  "v": "RF_2_dark_mode.mp4",
+  "vh": "0e4a5694",
+  "a": "RF_2_dark_mode_tr_ses.m4a",
+  "ah": "2c6e54dd",
+  "t": "Does Dark Mode Save Your Battery?",
+  "d": "Purdue University measured six apps on four phones with OLED screens. At full brightness dark mode cut the phone's power use by 39 to 47% on average. At 30 to 50% brightness it cut 3 to 9%; auto-brightness indoors usually sits around 30 to 40%. In Google News on a Pixel 5, light mode at 20% brightness used about the same power as dark mode at 50%. On a phone with an LCD screen, dark mode does not work the same way.\nSource: Dash and Hu, Purdue University, MobiSys 2021. Phones: Pixel 2, Moto Z3, Pixel 4, Pixel 5.\nThis video uses a synthetic voice and computer-drawn animation.",
+  "tt": "Karanlık Mod Pili Gerçekten Korur mu?",
+  "td": "Purdue Üniversitesi OLED ekranlı dört telefonda altı uygulamayı ölçtü. Parlaklık sonunaysa karanlık mod telefonun harcadığı gücü ortalama %39 ile %47 azalttı. %30 ile %50 parlaklıkta kazanç %3 ile %9; otomatik parlaklık evde genelde %30 ile %40 arasında duruyor. Pixel 5'te Google Haberler'de %20 parlaklıktaki aydınlık mod, %50 parlaklıktaki karanlık mod kadar harcadı. LCD ekranlı telefonda durum farklı.\nKaynak: Dash ve Hu, Purdue Üniversitesi, MobiSys 2021.\nBu videoda yapay ses ve bilgisayarla çizilmiş animasyon var.",
+  "date": "26 Oca 2027"
+ },
+ "RF_5": {
+  "v": "RF_5_fireplace.mp4",
+  "vh": "b75785ef",
+  "a": "RF_5_fireplace_tr_ses.m4a",
+  "ah": "84d2cf85",
+  "t": "Does a Fireplace Make Your House Colder?",
+  "d": "In 1979 a US government lab lit an open fireplace in a real house in California and metered the heating in every room. The fire gave off about 46,450 watts. The house as a whole gained 526, about 1%. The room with the fire got warm, while the rooms further away needed 664 watts more from their heaters. It was 10 °C outside; the report says colder weather would probably make the result negative. The fire was gas burners in an open fireplace. Early tests with wood came in under 5%. Closed stoves were not tested here.\nSource: Sonderegger and Modera, Lawrence Berkeley Laboratory, LBL-8949, 1979.\nThis video uses a synthetic voice and computer-drawn animation.",
+  "tt": "Şömine Evi Daha mı Soğuk Yapıyor?",
+  "td": "1979'da bir ABD devlet laboratuvarı Kaliforniya'da gerçek bir evde açık şömineyi yaktı ve her odanın ısıtmasını ölçtü. Ateş yaklaşık 46.450 vat verdi. Evin toplam kazancı 526 vattı, yani yaklaşık %1. Şömineli oda ısındı, uzaktaki odalar ısıtıcıdan 664 vat daha istedi. Dışarısı 10 dereceydi; rapora göre daha soğuk havada sonuç muhtemelen eksiye düşer. Ateş, açık şöminedeki gaz ocağıydı. Odunla ilk denemeler %5'in altında kaldı. Kapalı sobalar bu testte yok.\nKaynak: Sonderegger ve Modera, Lawrence Berkeley Laboratuvarı, LBL-8949, 1979.\nBu videoda yapay ses ve bilgisayarla çizilmiş animasyon var.",
+  "date": "27 Oca 2027"
+ },
+ "RF_4": {
+  "v": "RF_4_escalator.mp4",
+  "vh": "beae7213",
+  "a": "RF_4_escalator_tr_ses.m4a",
+  "ah": "641825e3",
+  "t": "Is the Escalator Faster If Nobody Walks?",
+  "d": "In late 2015 London Underground asked people at Holborn station to stand on both sides of the escalator. One escalator carried about 12,745 people in a week with a walking lane and about 16,220 in a week with everyone standing. It climbs 24 metres, and few people want to walk that far, so the walking lane runs half empty. The trial ended and the walking lane came back. If you walk, you still get up sooner yourself, and on short escalators walking still works better for everyone.\nSource: Harrison, Kukadia, Stoneman and Dyer, London Underground, Pilot for Standing on Both Sides of Escalators.\nThis video uses a synthetic voice and computer-drawn animation.",
+  "tt": "Kimse Yürümezse Yürüyen Merdiven Daha mı Hızlı?",
+  "td": "2015'in sonunda Londra Metrosu, Holborn istasyonunda yolculardan yürüyen merdivenin iki tarafında da durmalarını istedi. Aynı merdiven yürüme şeridi varken bir haftada yaklaşık 12.745, herkes durunca yaklaşık 16.220 kişi taşıdı. Merdiven 24 metre çıkıyor, o kadarını yürümek isteyen az olduğu için yürüme şeridi yarı boş kalıyor. Deneme bitti, yürüme şeridi geri geldi. Yürüyen kişi kendisi yine daha erken çıkıyor, kısa merdivenlerde de yürümek herkes için daha iyi.\nKaynak: Harrison, Kukadia, Stoneman ve Dyer, Londra Metrosu.\nBu videoda yapay ses ve bilgisayarla çizilmiş animasyon var.",
+  "date": "28 Oca 2027"
+ },
+ "RF_3": {
+  "v": "RF_3_hot_water.mp4",
+  "vh": "7bbfd799",
+  "a": "RF_3_hot_water_tr_ses.m4a",
+  "ah": "f93b41e3",
+  "t": "Does Hot Water Wash Your Hands Better?",
+  "d": "Twenty volunteers had a harmless strain of E. coli put on their hands, then washed. Water at 38 °C and at 15 °C removed the germs equally well. Time did matter: with plain soap, 20 seconds of lathering left about a third as many germs as 5 seconds (our math from a 0.5 log difference). Four of the six authors worked for GOJO, which makes soap.\nSource: Jensen et al., Rutgers University and GOJO, Journal of Food Protection, 2017.\nThis video uses a synthetic voice and computer-drawn animation.",
+  "tt": "Sıcak Su Elleri Daha mı İyi Temizler?",
+  "td": "Yirmi gönüllünün eline zararsız bir koli basili türü sürüldü, sonra ellerini yıkadılar. 38 derecelik su da 15 derecelik su da mikropları aynı ölçüde temizledi. Süre ise fark yarattı: sade sabunla 20 saniye köpürtmek, 5 saniyeye göre mikropların yaklaşık üçte birini bıraktı (0,5 log farktan bizim hesabımız). Altı yazardan dördü sabun üreticisi GOJO'da çalışıyordu.\nKaynak: Jensen ve ark., Rutgers Üniversitesi ve GOJO, Journal of Food Protection, 2017.\nBu videoda yapay ses ve bilgisayarla çizilmiş animasyon var.",
+  "date": "29 Oca 2027"
+ }
+}

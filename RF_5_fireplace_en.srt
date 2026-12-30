@@ -1,0 +1,52 @@
+1
+00:00:00,120 --> 00:00:02,423
+A fireplace warms up your house, right?
+
+2
+00:00:02,833 --> 00:00:04,472
+In nineteen seventy-nine,
+
+3
+00:00:04,472 --> 00:00:07,095
+a US lab lit one and metered every room.
+
+4
+00:00:07,656 --> 00:00:09,735
+Forty-six thousand watts of fire.
+
+5
+00:00:10,294 --> 00:00:12,135
+The house kept about five hundred.
+
+6
+00:00:12,795 --> 00:00:14,461
+The rest went up the chimney,
+
+7
+00:00:14,461 --> 00:00:17,026
+and pulled cold air in through the cracks.
+
+8
+00:00:17,587 --> 00:00:19,427
+So the living room got cosy.
+
+9
+00:00:19,427 --> 00:00:21,157
+The other rooms needed more heating.
+
+10
+00:00:21,717 --> 00:00:23,389
+And that was a mild day.
+
+11
+00:00:23,389 --> 00:00:25,654
+In real cold, the house could lose heat.
+
+12
+00:00:26,214 --> 00:00:27,550
+Light it for the mood.
+
+13
+00:00:27,550 --> 00:00:28,783
+Just don't call it heating.
+
