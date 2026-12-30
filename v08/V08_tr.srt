@@ -1,6 +1,6 @@
 1
 00:00:00,300 --> 00:00:03,004
-Köpeğin bir SUV'dan daha kötü.
+Köpeğin bir SUV'den daha kötü.
 
 2
 00:00:03,034 --> 00:00:07,451
@@ -27,7 +27,7 @@ süpermarketin en sıkıcı dört kelimesiyle.
 
 7
 00:00:20,350 --> 00:00:23,724
-Peki köpeğin bir SUV'dan kötü mü?
+Peki köpeğin bir SUV'den kötü mü?
 
 8
 00:00:24,924 --> 00:00:27,423
@@ -388,7 +388,7 @@ Sıkıcı olanlar arkada.
 
 89
 00:05:02,390 --> 00:05:05,005
-Et ve hayvansal yan ürünler.
+Et ve hayvansal türevler.
 
 90
 00:05:05,035 --> 00:05:09,010
@@ -437,7 +437,7 @@ araba yolculuğu köpekten pahalıya gelir.
 
 100
 00:05:40,183 --> 00:05:43,202
-Köpeğin SUV'dan kötü değil.
+Köpeğin SUV'den kötü değil.
 
 101
 00:05:43,232 --> 00:05:46,408
@@ -483,7 +483,7 @@ de onlar. Yani helal olsun.
 
 110
 00:06:19,109 --> 00:06:22,258
-Peki köpeğin bir SUV'dan kötü mü?
+Peki köpeğin bir SUV'den kötü mü?
 
 111
 00:06:22,288 --> 00:06:25,532
